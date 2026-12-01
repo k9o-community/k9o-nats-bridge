@@ -1,0 +1,19 @@
+{
+  "name": "@k9o-ext/nats-bridge",
+  "version": "1.0.1",
+  "description": "NATS Event Bridge identity for K9O (first-party, no transport code): manifest declaring the nats event_bridge surface and its databridge stream grants. The transport runs in bridge-runtime.",
+  "type": "module",
+  "main": "manifest.ts",
+  "types": "manifest.ts",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@k9o/extension-manifest": "^1.7.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.1.0",
+    "typescript": "^5.6.0"
+  }
+}
