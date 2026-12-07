@@ -1,6 +1,6 @@
 # NATS Event Bridge
 
-The NATS Event Bridge (slug `nats-bridge`) is an Event Bridge extension that delivers Pulse Stream events to a subject on a customer NATS server. It is a connector to an external server, never native peering. The extension is a manifest only: the transport runs in the platform's bridge runtime.
+The NATS Event Bridge (slug `nats-bridge`) is an Event Bridge extension that delivers Pulse Stream events to a subject on a tenant NATS server. It is a connector to an external server, never native peering. The extension is a manifest only: the transport runs in the platform's bridge runtime.
 
 ## Contents
 
@@ -53,7 +53,7 @@ The [usage guide](usage-guide.md) walks through the tasks. The `<org-slug>`, `<p
 **It does**
 
 - Declare one `event_bridge` surface with protocol `nats`, direction `sink` and JSON serialization.
-- Deliver Pulse Stream events to a subject on a customer NATS server.
+- Deliver Pulse Stream events to a subject on a tenant NATS server.
 - Declare the one `databridge` grant listed in [Install and configure](#4-install-and-configure), and no others.
 
 **It does not**
